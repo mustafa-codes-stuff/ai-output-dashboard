@@ -9,6 +9,12 @@ A minimalist dashboard built with Next.js 15 App Router that connects to an LLM 
 - **History Management**: Keeps track of your previously generated insights in React State, allowing you to instantly switch back to a previous insight without re-fetching.
 - **Premium UI**: Built with Tailwind CSS, featuring dark mode, glassmorphism, pulse loading skeletons, and smooth transitions.
 
+## Screenshots
+
+| Initial State | Filled State |
+| :---: | :---: |
+| ![Initial Dashboard](./samples/initial-dashboard.png) | ![Insights Generated](./samples/insights-generated.png) |
+
 ## Getting Started
 
 1. Navigate to the directory:
