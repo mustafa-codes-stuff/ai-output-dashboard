@@ -1,5 +1,7 @@
 # AI Output Dashboard
 
+**Live Demo**: [https://ai-output-dashboard.vercel.app/](https://ai-output-dashboard.vercel.app/)
+
 A minimalist dashboard built with Next.js 15 App Router that connects to an LLM to generate structured business insights.
 
 ## Features
